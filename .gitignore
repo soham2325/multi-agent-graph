@@ -1,0 +1,41 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# virtual environments
+.venv/
+venv/
+env/
+
+# generated runtime state
+code/state/sessions/
+code/state/memory.json
+code/state/logs/
+code/usage.json
+
+# gateway database
+gateway/gateway_v8.db
+gateway/*.db
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# claude internal
+.claude/settings.local.json
